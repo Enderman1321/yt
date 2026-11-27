@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "myvisuals",
+  "version": "${version}",
+  "name": "MyVisuals",
+  "description": "Wlasne efekty wizualne: hitmarker, wignieta, blysk po obrazeniach i ekran ustawien.",
+  "authors": ["N_2_"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.myvisuals.MyVisualsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
